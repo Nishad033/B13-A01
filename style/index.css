@@ -17,6 +17,7 @@ header{
     background: url(../assets/hero-bg.png);
     background-repeat: no-repeat;
     background-position:center 92px;
+    background-size: cover;
 
     height: 674px;
     
@@ -59,11 +60,9 @@ nav .menu a{
     border: 1px solid black;
     color: black;
 }
-
-#banner{
-    margin: 115.5px 120px 179.5px 120px ;
+#banner .banner-div{
+       margin: 115.5px 120px 179.5px 120px ;
     text-align: center;
-    
 }
 #banner .early {
     width: 229px;
@@ -195,6 +194,7 @@ nav .menu a{
 #note .note-container .note-box .note-card{
     padding: 69.5px 24px;
     text-align: center;
+    border-radius: 8px;
     box-shadow: 0 0 8px 0 #0000004f ;
     
     
