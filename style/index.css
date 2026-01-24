@@ -47,7 +47,7 @@ nav .menu a{
     font: medium;
     font-size: 16px;
 }
-.btn{
+.btn1{
     background-color: #469165;
     border: none;
     padding: 12.5px 16px;
@@ -55,6 +55,12 @@ nav .menu a{
     color: #FFFFFF;
     font-weight: 600px;
     font-size: 16px;
+    cursor: pointer;
+}
+.btn1:hover{
+    background-color: transparent;
+    border: 1px solid black;
+    color: black;
 }
 
 #banner{
@@ -128,6 +134,46 @@ nav .menu a{
     color: #30B868;
     text-align: center;
 }
+.buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+.btn2{
+    background-color: #469165;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 4px;
+    color: #FFFFFF;
+    font-weight: 600px;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    gap: 10px;
+}
+.btn2:hover{
+    background-color: transparent;
+     border: 1px solid white;
+}
+.btn3{
+    background-color:transparent;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 4px;
+    color: #FFFFFF;
+    font-weight: 600px;
+    font-size: 16px;
+    cursor: pointer;
+    border: 1px solid white;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.btn3:hover{
+    background-color: #469165;
+}
+
 #banner .banner-content p{
     font-size: 18px;
     font: 100;
@@ -255,20 +301,42 @@ nav .menu a{
     color: #627382;
     margin-bottom: 24px;
 }
-.access-container button{
-    text-align: center;
-    justify-content: space-between;
+.get{
+    align-items: center;
+    justify-content: center;
+
+}
+.btn4{
+    
+    width: 194px;
     background-color: #469165;
     border: none;
-    padding: 12.5px 16px;
+    padding: 12px 16px;
     border-radius: 4px;
     color: #FFFFFF;
     font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 0 auto;
 }
-.access-container button img{
-    
-    
+.btn4:hover{
+    background-color: transparent;
+    border: 1px solid black;
+    color: black;
+
 }
+.free-text{
+    margin-top: 16px;
+    font-size: 16px;
+    font:medium;
+    color: #627382;
+
+}
+    
+
 #footer{
     background-color: #001931;
 }
@@ -289,6 +357,14 @@ nav .menu a{
     color: #FFFFFF;
     margin-bottom: 4px;
     font-size: 20px;
+    margin-bottom: 16px;
+}
+#footer .footer-social .icons{
+    display: flex;
+    gap: 20px;
+}
+#footer .footer-social .icons img{
+    width: 20px;
 }
 #footer .footer-copyright{
     color: #FFFFFF;
@@ -296,7 +372,8 @@ nav .menu a{
     padding:0 120px;
 }
 #footer .footer-copyright hr{
-    color: #372c2c;
+    color: #E5E7EB;
+    opacity: 20%;
     padding:0 120px;
     
 }
